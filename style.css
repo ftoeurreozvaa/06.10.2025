@@ -1,0 +1,94 @@
+.rodina{
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: top;
+    margin: 10px;
+    flex-wrap: wrap;
+    min-width: 300px;
+    padding: 10px;
+    background-color: rgb(47, 45, 165);
+  
+
+}
+.kariera{
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: top;
+    margin: 10px;
+    flex-wrap: wrap;
+    min-width: 300px;
+    padding: 10px;
+     background-color: rgb(95, 75, 141);
+   
+}
+.konicky{
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: top;
+    margin: 10px;
+    flex-wrap: wrap;
+    min-width: 400px;
+    padding: 10px;
+     background-color: grey
+     
+    }
+
+    .karta-obrazky {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        
+     
+    }
+   
+    .karta-obrazky > div {
+        border: 1px solid #ccc;
+        padding: 15px;
+        width: 400px;
+        box-shadow: 2px 2px 8px rgba(104, 84, 196, 0.1);
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        flex-wrap: wrap;
+        
+    }
+
+    body {
+        background-color: lightslategray;
+    color:#000000}
+
+ 
+    table {
+        width: 90%;
+        margin: 40px auto;
+        border-collapse: collapse;
+      }
+      
+      
+      th, td {
+        border: 1px solid #555;
+        padding: 8px;
+      }
+      
+      
+      
+      th {
+        background: #444;
+        font-weight: bold;
+      }
+      
+      
+      
+      .white { background-color: #fff; color: #000; }
+      .red { background-color: #f88; color: #000; }
+      .blue { background-color: #88f; color: #000; }
+      
+      
+      
+      td:nth-child(2),
+      td:nth-child(5),
+      td:nth-child(8) {
+        font-weight: bold;
+      }
+      
+      
+     
